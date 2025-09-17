@@ -1,0 +1,127 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+export default function Portfolio() {
+  return (
+    <div className="font-sans text-gray-800">
+      {/* Hero Section */}
+      <section className="text-center py-20 bg-gray-50">
+        <h1 className="text-4xl font-bold mb-4">Program Manager | Strategy & Operations | AI-Driven Business Impact</h1>
+        <p className="max-w-2xl mx-auto text-lg mb-6">
+          I’m Suhas, a Program Manager with 6+ years of experience driving strategy, operations,
+          and customer experience across tech, logistics, and retail. I help businesses scale efficiently,
+          cut costs, and build future-ready solutions with AI and data.
+        </p>
+        <Button className="rounded-2xl px-6 py-3">View My Work</Button>
+      </section>
+
+      {/* About Me */}
+      <section className="py-16 px-6 max-w-4xl mx-auto">
+        <h2 className="text-3xl font-semibold mb-6">About Me</h2>
+        <p className="mb-4">
+          I started my career in risk analysis at Amazon India, moved into strategy and growth roles with DoorDash and Voly,
+          and now lead complex programs at Amazon Australia. My work spans scaling driver networks, cutting acquisition costs,
+          and launching AI-driven automation.
+        </p>
+        <p className="mb-4">
+          I’m passionate about ethical AI adoption and building solutions that empower people.
+          Outside of work, you’ll often find me on a motorbike ride or exploring new coffee spots —
+          two passions that keep me balanced and inspired.
+        </p>
+      </section>
+
+      {/* Experience */}
+      <section className="bg-gray-50 py-16 px-6">
+        <h2 className="text-3xl font-semibold mb-10 text-center">Experience</h2>
+        <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-xl mb-2">Amazon – Program Manager, Driver Growth (2024–Present)</h3>
+              <p><strong>Challenge:</strong> High driver acquisition costs and slow onboarding.</p>
+              <p><strong>Action:</strong> Streamlined sign-up flows, improved app UX, deployed AI chatbot.</p>
+              <p><strong>Impact:</strong> Cut costs by <strong>$1.1M/year</strong>, reduced onboarding time <strong>42%</strong>, boosted retention <strong>34%</strong>.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-xl mb-2">Amazon – Program Manager, Driver Experience (2022–2024)</h3>
+              <p><strong>Challenge:</strong> Customer support costs and slow regional expansion.</p>
+              <p><strong>Action:</strong> Optimized driver lifecycle, expanded into 10 new regions, improved compliance readiness.</p>
+              <p><strong>Impact:</strong> Reduced support costs by <strong>$200K/year</strong>, scaled weekly orders from <strong>200K → 560K</strong>, saved <strong>$400K</strong>.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-xl mb-2">DoorDash – Strategy & Operations (2019–2022)</h3>
+              <p><strong>Challenge:</strong> Surging demand during COVID and high driver churn.</p>
+              <p><strong>Action:</strong> Scaled supply 10x, launched retention strategies, improved onboarding and app UI.</p>
+              <p><strong>Impact:</strong> Cut cancellations from <strong>15% → 3.7%</strong>, reduced churn by <strong>20%</strong>, boosted efficiency <strong>15%</strong>.</p>
+            </CardContent>
+          </Card>
+        </div>
+        <div className="text-center mt-10 text-gray-600">
+          <p><em>Past Roles: Voly (2022), Meditrian (2017–2018), Amazon India (2016–2017)</em></p>
+        </div>
+      </section>
+
+      {/* Projects */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-semibold mb-10 text-center">Projects</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-lg mb-2">AI Chatbot Deployment</h3>
+              <p>Cut onboarding time 42% and reduced support escalations 78%.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-lg mb-2">DoorDash Retention Playbook</h3>
+              <p>Scaled driver supply 10x during COVID, cut churn by 20%.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6">
+              <h3 className="font-bold text-lg mb-2">Voly Market Entry</h3>
+              <p>Launched Melbourne with 3,000+ customers in 4 weeks.</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Skills */}
+      <section className="bg-gray-50 py-16 px-6">
+        <h2 className="text-3xl font-semibold mb-6 text-center">Skills</h2>
+        <div className="flex flex-wrap justify-center gap-3">
+          {["Stakeholder Management","P&L Optimization","Change Management","Customer Lifecycle","Market Entry","Program Management","Product Operations","AI Deployment","Process Optimization","Data Insights"].map(skill => (
+            <span key={skill} className="px-4 py-2 bg-white rounded-2xl shadow text-sm">{skill}</span>
+          ))}
+        </div>
+      </section>
+
+      {/* Education & Certifications */}
+      <section className="py-16 px-6 max-w-4xl mx-auto">
+        <h2 className="text-3xl font-semibold mb-6">Education & Certifications</h2>
+        <ul className="list-disc ml-6 space-y-2">
+          <li>MBA, Deakin University, Melbourne (2018–2020)</li>
+          <li>BE, Industrial Engineering, JSS Academy, Bangalore (2012–2016)</li>
+          <li>PMP Certification, PMI (2025–2028)</li>
+        </ul>
+      </section>
+
+      {/* Contact */}
+      <section className="bg-gray-100 py-16 text-center">
+        <h2 className="text-3xl font-semibold mb-6">Contact</h2>
+        <div className="space-x-4">
+          <Button asChild><a href="mailto:suhasbhushan21@gmail.com">Email Me</a></Button>
+          <Button asChild variant="outline"><a href="https://www.linkedin.com/in/suhasab" target="_blank">LinkedIn</a></Button>
+          <Button asChild variant="outline"><a href="/resume.pdf" download>Download Resume</a></Button>
+        </div>
+      </section>
+    </div>
+  );
+}

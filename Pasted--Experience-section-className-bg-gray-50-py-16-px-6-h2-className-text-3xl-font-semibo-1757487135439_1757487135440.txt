@@ -1,0 +1,37 @@
+{/* Experience */}
+<section className="bg-gray-50 py-16 px-6">
+  <h2 className="text-3xl font-semibold mb-10 text-center">Experience</h2>
+  <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+    
+    <Card>
+      <CardContent className="p-6">
+        <h3 className="font-bold text-xl mb-2">Amazon – Program Manager, Driver Growth (2024–Present)</h3>
+        <p><strong>Challenge:</strong> Rising acquisition costs and inconsistent onboarding experience.</p>
+        <p><strong>Action:</strong> Led cross-functional initiatives with product, operations, and marketing to streamline onboarding, improve app UX, and deploy an AI chatbot.</p>
+        <p><strong>Impact:</strong> Delivered <strong>$1.1M annual savings</strong>, cut onboarding time by <strong>42%</strong>, and increased retention <strong>34%</strong>.</p>
+      </CardContent>
+    </Card>
+
+    <Card>
+      <CardContent className="p-6">
+        <h3 className="font-bold text-xl mb-2">Amazon – Program Manager, Driver Experience (2022–2024)</h3>
+        <p><strong>Challenge:</strong> High customer support costs and limited regional reach.</p>
+        <p><strong>Action:</strong> Designed scalable processes for lifecycle improvements, partnered with supply chain and retail teams to unlock new markets, and embedded compliance strategies.</p>
+        <p><strong>Impact:</strong> Reduced support costs by <strong>$200K/year</strong>, expanded coverage to <strong>10 new regions</strong>, and generated <strong>$400K in annual savings</strong> through route optimization.</p>
+      </CardContent>
+    </Card>
+
+    <Card>
+      <CardContent className="p-6">
+        <h3 className="font-bold text-xl mb-2">DoorDash – Strategy & Operations (2019–2022)</h3>
+        <p><strong>Challenge:</strong> Surging demand during COVID and risk of driver churn.</p>
+        <p><strong>Action:</strong> Orchestrated rapid supply expansion, developed data-driven retention strategies, and partnered with product teams to enhance onboarding and app usability.</p>
+        <p><strong>Impact:</strong> Scaled supply capacity <strong>10x</strong>, reduced cancellations from <strong>15% → 3.7%</strong>, and cut churn by <strong>20%</strong>.</p>
+      </CardContent>
+    </Card>
+    
+  </div>
+  <div className="text-center mt-10 text-gray-600">
+    <p><em>Past Roles: Voly (2022), Meditrian (2017–2018), Amazon India (2016–2017)</em></p>
+  </div>
+</section>
